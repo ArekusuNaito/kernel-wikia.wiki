@@ -1,6 +1,6 @@
 ![The Red Haired Prince of Muspelheim](images/TheKnight/b.jpg)
 
-_The Knight (ナイト)_ is one of the most recurring characters of the series. He is known to be a very cheerful, joyful and emotional person, he's also known because of his alter ego [The Dark Knight](#The Dark Knight) His very first appearance wasn't at the Kernel Series, but in his personal series
+_The Knight (ナイト)_ is one of the most recurring characters of the series. He is known to be a very cheerful, joyful and emotional person, he's also known because of his alter ego [The Dark Knight](#the-dark-knight) His very first appearance wasn't at the Kernel Series, but in his personal series
 
 ## Abilities / Traits
 
