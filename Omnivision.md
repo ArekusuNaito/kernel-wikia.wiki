@@ -18,7 +18,7 @@ There's only one super class that acquires this power. Some believe that the ori
 - Alice Palmer
 
 ### Special cases
-There has been situations when other heroes used the power of Omnivision. None of these heroes inherit from that super class, yet they got it as a temporal gift from other heroes. [The Red Haired Prince](the-knight) received this gift in order to serve and protect others. Another special case is [Jannice](Jannice), while she doesn't inherit _Omnivision_ from `a0a0be73`, she actually is implementing it from that super class, so she's actually using Omnivision straight from it.
+There has been situations when other heroes used the power of Omnivision. None of these heroes inherit from that super class, yet they got it as a temporal gift from other heroes. [The Red Haired Prince](the-knight) received this gift in order to serve and protect others. Another special case is [Jannice](Jannice), while she doesn't inherit _Omnivision_ from `a0a0be73`, she actually is implementing it from that super class, so she's actually using Omnivision straight from it. Another myth talks about something called [The Jewel of Light](the-jewel-of-light), it is said that when channeling energy from it, it can give you the power of Omnivision.
 
 
 ## Trivia
