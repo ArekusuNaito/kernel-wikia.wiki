@@ -5,23 +5,23 @@ _The Knight (ナイト)_ is one of the most recurring characters of the series. 
 ## Abilities / Traits
 
 - Long crimson hair
-- A very powerful [Personal Trinity](Personal Trinity)
+- A very powerful [Entity Trinity](entity-trinity), boosted by the love towards others and others to him.
 - The power to bend and control fire to his will.
 - Minor Light magic
 - Dual swordsmanship
-- Incredible aggresive in battle
-- When battling with a party his battle style adds aggresive healing magic
-- Can transform to the Dark Knight
-- Inmune to almost every darkness magic ()
+- Incredible aggressive in battle
+- When battling with a party his battle style adds aggressive healing magic
+-
+- Inmune to almost every darkness magic
 - Weak to water
 
-## History
 
-Like many other [Heroes](Hero) he was called by [Kernel](Kernel) himself to prevent the [Infinite corruption](The-infinite-corruption).
 
-## The Battle of Neo Palm City
+## The Shattering
 
-After The Knight noticed a very unusual glitch activity, The Knight held a meeting with other heroes to discuss this situation. It was found that there was a very large and worrying glitch activity in a city called _Neo Palm City_, a city located in one of the universes completely dominated by darkness. Driven to protect life, he decided to travel to this city, sadly he was the only hero that could possible go to this place, thanks to his immunity against darkness itself (that the Dark Knight provides)
+After The Knight noticed a very unusual glitch activity, The Knight held a meeting with other heroes to discuss this situation. It was found that there was a very large and worrying glitch activity in a city called _Neo Palm City_, a city located in one of the universes completely dominated by darkness. Driven to protect life, he decided to travel to this city, sadly he was the only hero that could possible go to this place, thanks to his immunity against darkness itself (that the Dark Knight provides).
+
+Source: [The Shattering Log](http://kernel-logs.tumblr.com/post/171753912590/the-shattering)
 
 
 ## The Dark Knight
