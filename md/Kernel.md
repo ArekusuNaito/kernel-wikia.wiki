@@ -3,6 +3,7 @@
 ![](images/kernel/a.gif)
 - How some stories image Kernel
 
+Every Hero has spoken that they unlocked the ability to get their full potential after _an entity somehow touched their [Entity Trinity](entity-trinity)_
 
 ## Other names
 - The Creator
