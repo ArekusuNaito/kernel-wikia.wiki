@@ -8,7 +8,7 @@ Every Hero has spoken that they unlocked the ability to get their full potential
 ## The Multiverse
 We live in a multiverse. Each Universe allocated in an immeasurable divine memory block. There were theories involving  that this wasn't the case, that we lived in one immeasurable universe, yet this is not true, this is because each universe is a different instance with their own particular timeline with instances of the same beings but in different universes, this confirms that from Universe 0x1 every being is a different version of the beings at [Universe 0x0](universe-0x0).
 
-![](/images/kernel/b.gif)
+![](images/kernel/b.gif)
 
 ## Other names
 - The Creator
