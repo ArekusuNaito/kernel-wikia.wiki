@@ -1,6 +1,7 @@
 _The Omnivision_ is one of the highest traits that an entity can have. It allows the user's eyes to see _anything_ they want in the present time. At its peak, this ability allows its user to see any moment in any timeline. For example, the user could try to see the very end of the timeline, or the very beginning with the proper authentication credentials.
 
 ![](images/omnivision/a.jpg)
+
 - The Original Hero `a0a0be73` using her Omnivision.
 
 
